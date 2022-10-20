@@ -11,8 +11,8 @@ Please follow through each step to understand the Lost At Sea design process.
 + 4.2 [Medium-Fidelity Prototype](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.2-Medium-Fidelity-Prototype)
 + 4.3 [High-Fidelity Prototype](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.3-High-Fidelity-Prototype)
 5. [User Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-User-Research-and-Feedback)
-6. [Stand Up 1: Week 8](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Stand-Up-1:-Week-8)
-7. [Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/3.-Stand-Up-2:-Week-10)
+6. [Stand Up 1: Week 8](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-Stand-Up-1:-Week-8)
+7. [Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Stand-Up-2:-Week-10)
 8. [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
 9. [Final Reflection](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/9.-Final-Reflection)
 
