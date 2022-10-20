@@ -4,10 +4,10 @@ Welcome to Lost At Sea Wiki! Here is a little introduction to our team and what 
 ## Wiki Summary: 
 Please follow through each step to understand the Lost At Sea design process.
 1. [Concept Proposal Summary](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/1.-Concept-Proposal-Summary)
-2. [Design Process Overview](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.-Design-Process-Overview)
 3. [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-Background-Research)
-4. [User Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-User-Research-and-Feedback)
+2. [Design Process Overview](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.-Design-Process-Overview)
 5. [Prototypes](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Prototypes)
+4. [User Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-User-Research-and-Feedback)
 6. [Stand Up 1: Week 8](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Stand-Up-1:-Week-8)
 7. [Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/3.-Stand-Up-2:-Week-10)
 8. [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
