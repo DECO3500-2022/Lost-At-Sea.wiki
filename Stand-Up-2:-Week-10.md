@@ -1,0 +1,1 @@
+[Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/blob/main/wiki/4.%20Stand%20Up%202:%20Week%2010)
