@@ -1,6 +1,18 @@
 # Lost-At-Sea
 Welcome to Lost At Sea Wiki! Here is a little introduction to our team and what you will find in this Wiki.
 
+## Wiki Summary: 
+Please follow through each step to understand the Lost At Sea design process.
+1. [Concept Proposal Summary](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/1.-Concept-Proposal-Summary)
+2. [Stand Up 1: Week 8](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Stand-Up-1:-Week-8)
+3. [Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/3.-Stand-Up-2:-Week-10)
+4. [Design Process Overview](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.-Design-Process-Overview)
+5. [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-Background-Research)
+6. [User Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-User-Research-and-Feedback)
+7. [Prototypes](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Prototypes)
+8. [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
+9. [Final Reflection](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/9.-Final-Reflection)
+
 ## Team:
 ### James McAuley
 Studies Software Engineering at UQ. I am extremely interested in learning the design thought process and contributing what I can to produce a product for the exhibition. My strengths include working in a software focused professional workplace already and thus having experience with the team based product process. I also have experience with UX design and machine learning code which both have been fleshed out with the recent completion of my thesis. I definitely lack experience with the design thought process and what steps are involved into creating a product from an idea. For work, I usually get given ideas, a plan and a due date to complete the product (or section of code). I hope to achieve a working initial prototype which can be clearly shown in the exhibition for DECO3500. Ideally, this prototype can contribute to my and my team's project portfolios.
