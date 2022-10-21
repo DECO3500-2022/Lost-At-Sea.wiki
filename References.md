@@ -21,9 +21,22 @@ dl.acm.org/doi/10.1145/3491102.3502070
 
 ### [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Background-Research) References
 
+[1] Parameswaran, M., & Whinston, A. (2007). Social Computing: An Overview. Communications of the Association for Information Systems, 19, pp-pp. https://doi.org/10.17705/1CAIS.01937
+
+[2] Manion, Todd R.; Rao, Ravi T.; Shappell, Michael, "Method for efficient content distribution using a peer-to-peer networking infrastructure"
+
+[3] C. Mascolo, "The Power of Mobile Computing in a Social Era," in IEEE Internet Computing, vol. 14, no. 6, pp. 76-79, Nov.-Dec. 2010, doi: 10.1109/MIC.2010.150.
+
+[4] Schuler, Doug. "Social computing." Communications of the ACM, vol. 37, no. 1, Jan. 1994, p. 28. Gale Academic OneFile, link.gale.com/apps/doc/A15020184/AONE?u=loyoland_main&sid=googleScholar&xid=a0ceaa2e. Accessed 21 Oct. 2022.
+
+
 ### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback) References
 
 [1] W. V. Eerde, "Motivation and Reward Systems," University of   Amsterdam, Amsterdam, 2015.
 
 [2] C. H. Antoni, X. Baeten, S. J. Perkins, J. D. Shaw and M. Vartiainen,   "Reward management: Linking employee motivation and organizational   performance.," Journal of Personnel   Psychology, vol. 16, no. 2, pp. 57-60, 2016.
+
+[3] Slade S, Sergent SR. Interview Techniques. In: StatPearls. StatPearls Publishing, Treasure Island (FL); 2022. PMID: 30252339.
+
+[4] Opdenakker, R. (2006). Advantages and Disadvantages of Four Interview Techniques in Qualitative Research. Forum Qualitative Sozialforschung / Forum: Qualitative Social Research, 7(4). https://doi.org/10.17169/fqs-7.4.175
 
