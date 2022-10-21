@@ -20,3 +20,6 @@ Human Factors in Computing Systems.” ACM Conferences, 1 Apr. 2022,
 dl.acm.org/doi/10.1145/3491102.3502070
 
 ### [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Background-Research) References
+
+### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback) References
+
