@@ -1,4 +1,4 @@
-Please find all references list on this page.
+Please find all references listed on this page.
 
 ## Reference List:
 
@@ -32,11 +32,10 @@ dl.acm.org/doi/10.1145/3491102.3502070
 
 ### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback) References
 
-[1] W. V. Eerde, "Motivation and Reward Systems," University of   Amsterdam, Amsterdam, 2015.
+[1] Slade S, Sergent SR. Interview Techniques. In: StatPearls. StatPearls Publishing, Treasure Island (FL); 2022. PMID: 30252339.
 
-[2] C. H. Antoni, X. Baeten, S. J. Perkins, J. D. Shaw and M. Vartiainen,   "Reward management: Linking employee motivation and organizational   performance.," Journal of Personnel   Psychology, vol. 16, no. 2, pp. 57-60, 2016.
+[2] Opdenakker, R. (2006). Advantages and Disadvantages of Four Interview Techniques in Qualitative Research. Forum Qualitative Sozialforschung / Forum: Qualitative Social Research, 7(4). https://doi.org/10.17169/fqs-7.4.175
 
-[3] Slade S, Sergent SR. Interview Techniques. In: StatPearls. StatPearls Publishing, Treasure Island (FL); 2022. PMID: 30252339.
+[3] W. V. Eerde, "Motivation and Reward Systems," University of   Amsterdam, Amsterdam, 2015.
 
-[4] Opdenakker, R. (2006). Advantages and Disadvantages of Four Interview Techniques in Qualitative Research. Forum Qualitative Sozialforschung / Forum: Qualitative Social Research, 7(4). https://doi.org/10.17169/fqs-7.4.175
-
+[4] C. H. Antoni, X. Baeten, S. J. Perkins, J. D. Shaw and M. Vartiainen,   "Reward management: Linking employee motivation and organizational   performance.," Journal of Personnel   Psychology, vol. 16, no. 2, pp. 57-60, 2016.
