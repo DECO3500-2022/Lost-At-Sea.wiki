@@ -1,7 +1,8 @@
 # Lost-At-Sea
 Welcome to Lost At Sea Wiki! Here is a little introduction to our team and what you will find in this Wiki.
+Link to [Wiki Summary](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/Wiki-Summary)
 
-## Wiki Summary: 
+## Wiki Directions: 
 Please follow through each step to understand the Lost At Sea design process.
 1. [Concept Proposal Summary](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/1.-Concept-Proposal-Summary)
 3. [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Background-Research)
@@ -15,6 +16,8 @@ Please follow through each step to understand the Lost At Sea design process.
 7. [Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Stand-Up-2:-Week-10)
 8. [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
 9. [Final Reflection](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/9.-Final-Reflection)
+[Promotional Material](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/Promotional-Material)
+[Reference List](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/References)
 
 ## Team:
 ### James McAuley
