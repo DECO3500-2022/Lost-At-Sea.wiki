@@ -1,5 +1,5 @@
 # Lost-At-Sea
-Welcome to Lost At Sea Wiki Summary! This is a summary of the DECO3500 Wiki and does not contain all the information that has been produced by the team. Please use this as a condensed version of the Wiki page not the assessed Wiki page. For more information and a guideline to follow the design process see [Home Page](https://github.com/DECO3500-2022/Lost-At-Sea/wiki).
+Welcome to Lost At Sea Wiki Summary! This is a summary of the DECO3500 Wiki and does not contain all the information that has been produced by the team. Please use this as a condensed version of the Wiki pages (in less than 1000 words) and hopefully not the assessed Wiki page. For more information and a guideline to follow the design process see [Home Page](https://github.com/DECO3500-2022/Lost-At-Sea/wiki).
 
 # ![Poster](https://user-images.githubusercontent.com/71433203/196400895-f07a6971-b32e-4932-946b-079a7d6a4302.png)
 
@@ -72,10 +72,10 @@ After every phase is complete, this process was repeated for each fidelity of th
 ### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback)
 According to the proposed design process, user testing and data collection were to be conducted after the completion of each prototype to create new requirements that can be implemented and improved upon in the next iteration of the prototype. The type of user testing changed throughout the project as some techniques would be less effective when applied to lower fidelity prototypes. For example, it would not be as effective to apply usability testing to the low-fidelity prototype rather than a semi-structured pluralistic walkthrough. They are similar user testing techniques but provide very different outcomes when applied to sketched prototypes as someone must support the user to highlight "clickable" and "non-clickable pages". A usability test would require too much input and influence from the interviewer that could taint or skew the data gathered. This mindset of flexible data gathering was applied throughout the semester and reflected upon at each group meeting, see [meetings](https://github.com/DECO3500-2022/Lost-At-Sea/tree/main/meetings) for more information.
 
-### Stand Up's [1](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-Stand-Up-1:-Week-8) & [2](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Stand-Up-2:-Week-10)
-Summaries
+## For more feedback information see Stand Up's [1](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-Stand-Up-1:-Week-8) & [2](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Stand-Up-2:-Week-10)
 
 ### [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
+Many social and mobile design aspects have been implemented into the project's features with a clear goal to portray our team's learning of the course content. These features create social and mobile aspects such as synchronous communication, interpersonal/social communication, asynchronous communication and motivators. The initial direction of the project was actually incorrect as we focused on creating a feasible and functional product that can be fully experienced on exhibition day. This changed after discussion with tutors and a more clear goal of showcasing the unique aspects of our design that portray social and mobile computing aspects. 
 
 ## Team Contribution
 **Adrian Low**
