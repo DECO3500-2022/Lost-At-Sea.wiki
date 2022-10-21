@@ -23,3 +23,7 @@ dl.acm.org/doi/10.1145/3491102.3502070
 
 ### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback) References
 
+[1] W. V. Eerde, "Motivation and Reward Systems," University of   Amsterdam, Amsterdam, 2015.
+
+[2] C. H. Antoni, X. Baeten, S. J. Perkins, J. D. Shaw and M. Vartiainen,   "Reward management: Linking employee motivation and organizational   performance.," Journal of Personnel   Psychology, vol. 16, no. 2, pp. 57-60, 2016.
+
