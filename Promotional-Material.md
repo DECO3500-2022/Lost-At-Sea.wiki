@@ -14,3 +14,6 @@
 
 [Mircoboard](https://miro.com/app/board/uXjVPZ93ht0=/)
 
+[Brochure First Draft](https://github.com/DECO3500-2022/Lost-At-Sea/blob/main/promotional%20material/flyer-first%20draft.pdf)
+
+[Poster First Draft](https://github.com/DECO3500-2022/Lost-At-Sea/blob/main/promotional%20material/poster%20first%20draft.pdf)
