@@ -6,7 +6,7 @@ Please follow through each step to understand the Lost At Sea design process.
 1. [Concept Proposal Summary](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/1.-Concept-Proposal-Summary)
 3. [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-Background-Research)
 2. [Design Process Overview](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.-Design-Process-Overview)
-4. [Prototypes](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Prototypes)
+4. [Prototype](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.-Prototypes)
 + 4.1 [Low-Fidelity Prototype](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.1-Low-Fidelity-Prototype)
 + 4.2 [Medium-Fidelity Prototype](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.2-Medium-Fidelity-Prototype)
 + 4.3 [High-Fidelity Prototype](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/4.3-High-Fidelity-Prototype)
