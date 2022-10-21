@@ -16,7 +16,9 @@ Please follow through each step to understand the Lost At Sea design process.
 7. [Stand Up 2: Week 10](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Stand-Up-2:-Week-10)
 8. [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
 9. [Final Reflection](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/9.-Final-Reflection)
+
 [Promotional Material](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/Promotional-Material)
+
 [Reference List](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/References)
 
 ## Team:
