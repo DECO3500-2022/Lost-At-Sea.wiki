@@ -29,6 +29,9 @@ dl.acm.org/doi/10.1145/3491102.3502070
 
 [4] Schuler, Doug. "Social computing." Communications of the ACM, vol. 37, no. 1, Jan. 1994, p. 28. Gale Academic OneFile, link.gale.com/apps/doc/A15020184/AONE?u=loyoland_main&sid=googleScholar&xid=a0ceaa2e. Accessed 21 Oct. 2022.
 
+### [Design Process Overview](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/3.-Design-Process-Overview) References
+
+[1] WILEY, Interaction Design - Beyond Human-Computer Interaction, John Wiley & Sons Lits, The Atrium, Southern Gate, Chichester, West Sussex, P019 8SQ, United Kingdom, 1988
 
 ### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback) References
 
