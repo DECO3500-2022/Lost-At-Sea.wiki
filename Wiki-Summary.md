@@ -40,17 +40,18 @@ The database runs on sqlite3 with seeded data (this is included in the project)
 [Video Link](https://user-images.githubusercontent.com/70872692/197107362-4116f8f3-0fd4-4e0e-a3fb-28c3b36475ff.mp4)
 
 ## Wiki Summaries
-### Concept Proposal Summary
+Please follow the header links for more information. 
+### [Concept Proposal Summary](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/1.-Concept-Proposal-Summary)
 The concept proposal will focus on the domain of online learning (more specifically, coding/programming) and would like to find out how effective online learning is compared to someone who studied in person at a school or university. Our target audience for this proposal is geared toward High School Graduates and University Students. During the 2020-2021 global COVID-19 lockdown, many students’ first encounters with coding/programming are done online.
 
 From the paper published by Ada S. Kim [1], online coding platforms are becoming very popular in recent years, and there is little knowledge of their quality and effectiveness in teaching core programming principles. After analysing 30 platforms, the result suggests that most online coding platforms are still immature and do not achieve some key principles in learning the topic. Several developments are needed to show evidence that it achieves proper learning outcomes. The main problem with these online platforms is that there is very little feedback given to students. Moreover, the main structure for many of these learning platforms is to teach concepts in multiple series of checkpoints. Not much evidence shows that students fully grasp the material after these checkpoints.
 
-### Background Research
+### [Background Research](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/2.-Background-Research)
 From the questionnaire we conducted on several UQ students, we found several people who learned programming primarily from two sources, online learning platforms (such as Udemy, Codecademy, w3schools, etc.) and educational institutions (schools/universities). From our findings, probing into these platforms, online learning platforms are mobile (but not very social). On the other hand, from observations from a university class (CSSE2310 tutorial), we found several social interactions between students and tutors (however, it is not mobile).
 
 For our project, we want to create a social, online learning platform that weaves the social aspect of being in a tutorial class and the mobile aspect of online learning platforms. We interviewed two experts in the field of online learning: Marie Boden and Richard Smith, both lecturers in UQ and QUT, respectively. We asked what a platform would look like and the problems that need to be solved in the domain space to deliver a social-online learning experience effectively. (A detailed breakdown of the interviews are attached below)
 
-### Design Process Overview
+### [Design Process Overview](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/3.-Design-Process-Overview)
 The Lost At Sea team strived to follow the Interaction design lifecycle from Preece, Rogers and Sharp and the Designing for Location Dependence framework [4]. This framework divided the project into four stages; Creating Requirements, Conceptualising Interaction, Design Prototyping, Data Collection and Analysis.
 
 
@@ -68,13 +69,13 @@ The fourth phase of the design process was user testing and data gathering. This
 
 After every phase is complete, this process was repeated for each fidelity of the prototype thus creating a refinement process and increasing the quality of the project design. Unlike many other design processes that provide a finite guideline of the design process, the Lost At Sea team intentionally chose a process that can be repeated as we believed that a repeatable process would be more effective. This also allowed for new information to be applied each time to lay a stronger 'foundation' for our prototype to be supported. 
 
-### User Testing, Research and Feedback
+### [User Testing, Research and Feedback](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/5.-User-Testing,-Research-and-Feedback)
 According to the proposed design process, user testing and data collection were to be conducted after the completion of each prototype to create new requirements that can be implemented and improved upon in the next iteration of the prototype. The type of user testing changed throughout the project as some techniques would be less effective when applied to lower fidelity prototypes. For example, it would not be as effective to apply usability testing to the low-fidelity prototype rather than a semi-structured pluralistic walkthrough. They are similar user testing techniques but provide very different outcomes when applied to sketched prototypes as someone must support the user to highlight "clickable" and "non-clickable pages". A usability test would require too much input and influence from the interviewer that could taint or skew the data gathered. This mindset of flexible data gathering was applied throughout the semester and reflected upon at each group meeting, see [meetings](https://github.com/DECO3500-2022/Lost-At-Sea/tree/main/meetings) for more information.
 
-### Stand Up's 1 & 2
+### Stand Up's [1](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/6.-Stand-Up-1:-Week-8) & [2](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/7.-Stand-Up-2:-Week-10)
 Summaries
 
-### Social and Mobile Features
+### [Social and Mobile Features](https://github.com/DECO3500-2022/Lost-At-Sea/wiki/8.-Social-and-Mobile-Features)
 
 ## Team Contribution
 **Adrian Low**
