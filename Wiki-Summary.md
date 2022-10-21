@@ -1,5 +1,5 @@
 # Lost-At-Sea
-Welcome to Lost At Sea Wiki Summary! This is a summary of the DECO3500 Wiki and does not contain all the information that has been produced by the team. For more information and a guideline to follow the design process see [Home Page](https://github.com/DECO3500-2022/Lost-At-Sea/wiki).
+Welcome to Lost At Sea Wiki Summary! This is a summary of the DECO3500 Wiki and does not contain all the information that has been produced by the team. Please use this as a condensed version of the Wiki page not the assessed Wiki page. For more information and a guideline to follow the design process see [Home Page](https://github.com/DECO3500-2022/Lost-At-Sea/wiki).
 
 # ![Poster](https://user-images.githubusercontent.com/71433203/196400895-f07a6971-b32e-4932-946b-079a7d6a4302.png)
 
